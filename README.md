@@ -1,1 +1,2 @@
-# Result_Managment_System
+# Result_Managment_System 
+This is a simple result management system built using Python. It allows users to input student information, including their name, roll number, and marks for various subjects. The system then calculates the total marks and percentage for each student and displays the results.
